@@ -13,3 +13,9 @@ If you want to use this material in your own courses, please do so, with attribu
 
 ## projects:
 - Teach this class in 2027 Spring.
+
+## to-do items and bugs:
+- Upgrade all Problem Sets to 5 problems by adding an easy Lecture-related problem.
+- Upgrade the Problem Set layout to use the stuff I built for *Computational Physics*.
+- Rename Exams to Quizzes and upgrade the Quiz layout similarly to Problem Set layouts.
+- Audit all materials for branding.
