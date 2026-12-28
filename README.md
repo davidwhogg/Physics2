@@ -1,5 +1,7 @@
 # Physics 2
-materials for introductory electromagnetism (and related matters)
+*Materials for introductory electromagnetism (and related matters).*
+
+This repository contains material that has been used in NYU *Physics II* and NYU *General Physics II* over the last two decades.
 
 ## author:
 - **David W. Hogg** (NYU)
